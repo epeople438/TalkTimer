@@ -1,0 +1,99 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 55;
+	objects = {
+/* Begin PBXBuildFile section */
+		BA9FBAE115BD4F7D90862407 /* TalkTimerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A450E254827427C8F077BC2; };
+		362E6E26A30F4EA1A56FA4C4 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3AC701F32424F74ABB86EFF; };
+		1188233D3C934AE0858A2ADD /* TimerEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3935FF4DF55043319CF907C5; };
+		47A39D2522164BB5B7AFE735 /* OverlayWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = B960BFAADC844EAB92310450; };
+		79B9FDD009994B4BBC87A72D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B82B48A071B84D43B69168E8; };
+/* End PBXBuildFile section */
+/* Begin PBXFileReference section */
+		3A450E254827427C8F077BC2 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TalkTimerApp.swift; sourceTree = "<group>"; };
+		F3AC701F32424F74ABB86EFF = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		3935FF4DF55043319CF907C5 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerEngine.swift; sourceTree = "<group>"; };
+		B960BFAADC844EAB92310450 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayWindow.swift; sourceTree = "<group>"; };
+		EE1725B853A549E7BAE7316D = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B82B48A071B84D43B69168E8 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F919306BF121425DA3CB93CA /* TalkTimer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = TalkTimer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+/* Begin PBXFrameworksBuildPhase section */
+		C2368BDEC12542DA97AA4088 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+/* Begin PBXGroup section */
+		D32CE2E3D6FC467A8D39BD6A = {
+			isa = PBXGroup;
+			children = (
+				E6E02D209413434AAFD214B1 /* TalkTimer */,
+				FB8C429D1B5346399FCF0FAB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E6E02D209413434AAFD214B1 = {
+			isa = PBXGroup;
+			children = (
+				3A450E254827427C8F077BC2,
+				F3AC701F32424F74ABB86EFF,
+				3935FF4DF55043319CF907C5,
+				B960BFAADC844EAB92310450,
+				B82B48A071B84D43B69168E8,
+				EE1725B853A549E7BAE7316D,
+			);
+			path = TalkTimer;
+			sourceTree = "<group>";
+		};
+		FB8C429D1B5346399FCF0FAB = {
+			isa = PBXGroup;
+			children = (F919306BF121425DA3CB93CA);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+/* Begin PBXNativeTarget section */
+		EA41BCFB2C4240938A247ABD /* TalkTimer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9101A224D615439CA0B13D63;
+			buildPhases = (8DE9A01E493F428CA14C998F, 6B9623CFEDCF4F4DB14B9852, C2368BDEC12542DA97AA4088);
+			buildRules = ();
+			dependencies = ();
+			name = TalkTimer;
+			productName = TalkTimer;
+			productReference = F919306BF121425DA3CB93CA;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+/* Begin PBXProject section */
+		B14496EAAD0047C6B1486FD7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = { LastSwiftUpdateCheck = 1500; LastUpgradeCheck = 1500; };
+			buildConfigurationList = 4B7B33EC0BAA416EAD1041FA;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			knownRegions = (en, Base,);
+			mainGroup = D32CE2E3D6FC467A8D39BD6A;
+			productRefGroup = FB8C429D1B5346399FCF0FAB;
+			targets = (EA41BCFB2C4240938A247ABD);
+		};
+/* End PBXProject section */
+/* Begin PBXResourcesBuildPhase section */
+		6B9623CFEDCF4F4DB14B9852 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (79B9FDD009994B4BBC87A72D); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+/* Begin PBXSourcesBuildPhase section */
+		8DE9A01E493F428CA14C998F = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (BA9FBAE115BD4F7D90862407, 362E6E26A30F4EA1A56FA4C4, 1188233D3C934AE0858A2ADD, 47A39D2522164BB5B7AFE735); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+/* Begin XCBuildConfiguration section */
+		1A1B94AA939B4EC98068C65A /* Debug */ = {isa = XCBuildConfiguration; buildSettings = { MACOSX_DEPLOYMENT_TARGET = 12.0; SDKROOT = macosx; }; name = Debug; };
+		2C0C32AECDCA48409BBEBF49 /* Release */ = {isa = XCBuildConfiguration; buildSettings = { MACOSX_DEPLOYMENT_TARGET = 12.0; SDKROOT = macosx; }; name = Release; };
+		8512AC8E53204EF9819871F4 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = { ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = TalkTimer/Info.plist; LD_RUNPATH_SEARCH_PATHS = "@executable_path/../Frameworks"; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.example.talktimer; PRODUCT_NAME = TalkTimer; SWIFT_VERSION = 5.0; }; name = Debug; };
+		5CBD7DFE0A534FC1BD013467 /* Release */ = {isa = XCBuildConfiguration; buildSettings = { ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = TalkTimer/Info.plist; LD_RUNPATH_SEARCH_PATHS = "@executable_path/../Frameworks"; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.example.talktimer; PRODUCT_NAME = TalkTimer; SWIFT_VERSION = 5.0; }; name = Release; };
+/* End XCBuildConfiguration section */
+/* Begin XCConfigurationList section */
+		4B7B33EC0BAA416EAD1041FA = {isa = XCConfigurationList; buildConfigurations = (1A1B94AA939B4EC98068C65A, 2C0C32AECDCA48409BBEBF49); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		9101A224D615439CA0B13D63 = {isa = XCConfigurationList; buildConfigurations = (8512AC8E53204EF9819871F4, 5CBD7DFE0A534FC1BD013467); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = B14496EAAD0047C6B1486FD7;
+}
